@@ -1,13 +1,14 @@
 import { Container, Typography } from "@mui/material";
+import Head from "../components/Head";
+import Main from "../components/Main";
+import Menu from "../components/Menu";
 
 export default function Dashboard() {
   return (
-    <Container maxWidth="lg" sx={{ mt: 4, mb : 4 }}>
-        <Typography variant="h4" gutterBottom textAlign="center">
-            🏓 탁구대 현황판
-        </Typography>
-
-
+    <Container maxWidth={false} sx={{  px : 2, minHeight: "100vh", boxSizing : "border-box", py : 2, display: "flex", flexDirection: "column", }}>
+        <Head />
+        <Main />
+        <Menu />
     </Container>
   );
 }
